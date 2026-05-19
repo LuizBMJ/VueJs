@@ -1,79 +1,91 @@
-# Sistema de Comentários Vue.js
+# Vue Comments System
 
-Um projeto simples de sistema de comentários desenvolvido com Vue.js 3 e Vite.
+> Comment system built with Vue.js 3, Vite, and localStorage persistence
 
-## Descrição
+![Badge](https://img.shields.io/badge/Vue.js_3-4FC08D?style=flat-square\&logo=vuedotjs\&logoColor=white)
+![Badge](https://img.shields.io/badge/Vite-646CFF?style=flat-square\&logo=vite\&logoColor=white)
+![Badge](https://img.shields.io/badge/JavaScript-ES6+-F7DF1E?style=flat-square\&logo=javascript\&logoColor=black)
+![Badge](https://img.shields.io/badge/localStorage-000000?style=flat-square\&logo=javascript\&logoColor=white)
+![Badge](https://img.shields.io/badge/License-MIT-yellow?style=flat-square\&logo=open-source-initiative\&logoColor=white)
 
-Este projeto é uma aplicação web que permite adicionar, listar e excluir comentários. Os dados são persistidos no localStorage do navegador, garantindo que os comentários permaneçam salvos mesmo após o refresh da página.
+---
 
-## Funcionalidades
+## 📌 Overview
 
-- Adicionar novos comentários com nome e mensagem
-- Listar todos os comentários cadastrados
-- Excluir comentários individualmente
-- Persistência de dados via localStorage
-- Validação para evitar mensagens vazias
+This project is a simple comment system developed with Vue.js 3 and Vite.
+The application allows users to add, display, and remove comments while persisting the data using the browser's localStorage API.
+It was created as a frontend practice project focused on component-based architecture, state management with composables, and reactive user interfaces using the Vue.js ecosystem.
 
-## Tecnologias
+## 🛠️ Technologies
 
-- **Vue.js 3** - Framework progressivo para construção de interfaces
-- **Vite** - Build tool rápida para projetos Vue
-- **JavaScript (ES6+)** - Linguagem de programação
+* **Vue.js 3** — Progressive JavaScript framework for building user interfaces
+* **Vite** — Fast development and build tool for Vue applications
+* **JavaScript (ES6+)** — Main programming language used in the project
+* **localStorage** — Browser storage API used for data persistence
 
-## Pré-requisitos
+## 📁 Project Structure
 
-- Node.js versão 20.19.0 ou superior
+```bash id="k8m2vr"
+.
+├── src/
+│   ├── components/
+│   │   ├── Comments.vue        # Main comments component
+│   │   └── FormToDo.vue        # Comment form component
+│   │
+│   ├── composables/
+│   │   └── useComments.js      # Shared state and logic
+│   │
+│   ├── assets/
+│   │   ├── base.css            # Base styles
+│   │   └── main.css            # Main application styles
+│   │
+│   ├── App.vue                 # Root component
+│   └── main.js                 # Application entry point
+│
+├── package.json                # Project dependencies and scripts
+├── vite.config.js              # Vite configuration
+├── README.md                   # Project documentation
+└── LICENSE                     # Project license
+```
 
-## Instalação
+## 🚀 Getting Started
 
-Clone o repositório e instale as dependências:
+Clone the repository:
 
-```bash
+```bash id="x3q7na"
+git clone https://github.com/LuizBMJ/vue-comments-system.git
+```
+
+Navigate to the project folder:
+
+```bash id="m6p1tk"
+cd vue-comments-system
+```
+
+Install the dependencies:
+
+```bash id="q4v9ls"
 npm install
 ```
 
-## Como Executar
+Start the development server:
 
-### Desenvolvimento
-
-Inicia o servidor de desenvolvimento com hot reload:
-
-```bash
+```bash id="t2n8wy"
 npm run dev
 ```
 
-### Produção
+Generate the production build:
 
-Gera os arquivos otimizados para produção:
-
-```bash
+```bash id="r7x5fa"
 npm run build
 ```
 
-### Visualizar Build
+Preview the production build locally:
 
-Executa uma prévia do build de produção:
-
-```bash
+```bash id="z1k4mq"
 npm run preview
 ```
 
-## Estrutura do Projeto
+## 📄 License
 
-```
-src/
-├── components/
-│   ├── Comments.vue      # Componente principal de comentários
-│   └── FormToDo.vue     # Formulário para adicionar comentários
-├── composables/
-│   └── useComments.js    # Lógica compartilhada (state e funções)
-├── assets/
-│   ├── base.css         # Estilos base
-│   └── main.css         # Estilos principais
-├── App.vue              # Componente raiz
-└── main.js              # Ponto de entrada da aplicação
-```
-
-## Licença
-
-[![Licença MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
+This project is licensed under the [MIT License](https://opensource.org/licenses/MIT).
